@@ -1,0 +1,23 @@
+import unreal
+EAL = unreal.EditorAssetLibrary
+EAS = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
+SMS = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
+old = unreal.load_asset("/Game/HunzaEnv/Meshes/SM_Hunza_BackdropRange")
+mat = old.get_material(0)
+sm = unreal.load_asset("/Game/HunzaValley/Meshes/SM_HV_BackdropRange")
+print("bounds", sm.get_bounds(), "mats", sm.get_num_sections(0) if hasattr(sm,"get_num_sections") else "", "old mat", mat)
+sm.set_material(0, mat)
+ns = sm.get_editor_property("nanite_settings"); ns.set_editor_property("enabled", True); sm.set_editor_property("nanite_settings", ns)
+try: SMS.remove_collisions(sm)
+except Exception as e: print("remcol", e)
+bs = sm.get_editor_property("body_setup")
+if bs: bs.set_editor_property("collision_trace_flag", unreal.CollisionTraceFlag.CTF_USE_SIMPLE_AS_COMPLEX)
+print("save mesh", EAL.save_asset("/Game/HunzaValley/Meshes/SM_HV_BackdropRange", only_if_is_dirty=False))
+a = EAS.spawn_actor_from_object(sm, unreal.Vector(0, 0, 0), unreal.Rotator(0, 0, 0))
+a.set_actor_label("BD_HV_BackdropRange"); a.set_folder_path("Env/Backdrop")
+a.set_actor_scale3d(unreal.Vector(100, 100, 100))
+c = a.static_mesh_component
+c.set_collision_profile_name("NoCollision"); c.set_editor_property("can_ever_affect_navigation", False)
+c.set_editor_property("cast_dynamic_shadow", True)
+o, e = a.get_actor_bounds(False); print("actor bounds", o, e)
+print("save", unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level())

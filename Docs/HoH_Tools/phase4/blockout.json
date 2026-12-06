@@ -1,0 +1,1740 @@
+{
+"items": [
+{
+"label": "BO_House_01",
+"folder": "Env/Village",
+"x": -48.1112109850679,
+"y": 140.2287497825467,
+"sx": 7,
+"sy": 6,
+"sz": 7.0,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_01",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_02",
+"folder": "Env/Village",
+"x": -42.768789014932096,
+"y": 164.65125021745328,
+"sx": 8,
+"sy": 7,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_02",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_03",
+"folder": "Env/Village",
+"x": -13.551210985067899,
+"y": 132.6687497825467,
+"sx": 8,
+"sy": 7,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_03",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_04",
+"folder": "Env/Village",
+"x": -8.208789014932092,
+"y": 157.09125021745328,
+"sx": 9,
+"sy": 7,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_04",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_05",
+"folder": "Env/Village",
+"x": 22.928789014932107,
+"y": 124.68874978254674,
+"sx": 8,
+"sy": 7,
+"sz": 7.0,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_05",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_06",
+"folder": "Env/Village",
+"x": 28.27121098506791,
+"y": 149.1112502174533,
+"sx": 7,
+"sy": 6,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_06",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_07",
+"folder": "Env/Village",
+"x": 59.40878901493208,
+"y": 116.70874978254675,
+"sx": 8,
+"sy": 7,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_07",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_08",
+"folder": "Env/Village",
+"x": 64.75121098506789,
+"y": 141.1312502174533,
+"sx": 9,
+"sy": 7,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_08",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_09",
+"folder": "Env/Village",
+"x": 90.12878901493211,
+"y": 109.98874978254672,
+"sx": 8,
+"sy": 7,
+"sz": 7.0,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_09",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_10",
+"folder": "Env/Village",
+"x": 95.47121098506791,
+"y": 134.41125021745327,
+"sx": 9,
+"sy": 7,
+"sz": 4.5,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_House_10",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_11",
+"folder": "Env/Village",
+"x": -52.28718707889796,
+"y": 176.0,
+"sx": 7,
+"sy": 6,
+"sz": 4.5,
+"yaw": 120,
+"pitch": 0.0,
+"group": "BO_House_11",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_12",
+"folder": "Env/Village",
+"x": -80.0,
+"y": 192.0,
+"sx": 8,
+"sy": 7,
+"sz": 4.5,
+"yaw": 180,
+"pitch": 0.0,
+"group": "BO_House_12",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_13",
+"folder": "Env/Village",
+"x": -112.0,
+"y": 160.0,
+"sx": 8,
+"sy": 7,
+"sz": 7.0,
+"yaw": 270,
+"pitch": 0.0,
+"group": "BO_House_13",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_House_SideStreet",
+"folder": "Env/Village",
+"x": -159.51551193845154,
+"y": 222.48276451283164,
+"sx": 10,
+"sy": 8,
+"sz": 6.5,
+"yaw": 138.01278750418336,
+"pitch": 0.0,
+"group": "BO_House_SideStreet",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_KarimHouse",
+"folder": "Env/Village",
+"x": -114,
+"y": 108,
+"sx": 14,
+"sy": 12,
+"sz": 8,
+"yaw": 56.309932474020215,
+"pitch": 0.0,
+"group": "BO_KarimHouse",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_EastGate_Pillar1",
+"folder": "Env/Village",
+"x": 110.83713393389147,
+"y": 113.13710554172792,
+"sx": 3,
+"sy": 3,
+"sz": 7,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_EastGate_Pillar1",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_EastGate_Pillar2",
+"folder": "Env/Village",
+"x": 113.16286606610853,
+"y": 122.86289445827208,
+"sx": 3,
+"sy": 3,
+"sz": 7,
+"yaw": -13.448615051686517,
+"pitch": 0.0,
+"group": "BO_EastGate_Pillar2",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_EastGate_Lintel",
+"folder": "Env/Village",
+"x": 112,
+"y": 118,
+"sx": 13,
+"sy": 3,
+"sz": 1.5,
+"yaw": 76.55138494831348,
+"pitch": 0.0,
+"group": "BO_EastGate_Lintel",
+"zrel": 5.5,
+"absz": null
+},
+{
+"label": "BO_Fort_Keep",
+"folder": "Env/Village",
+"x": -172,
+"y": -95,
+"sx": 28,
+"sy": 20,
+"sz": 12,
+"yaw": 20,
+"pitch": 0.0,
+"group": "BO_Fort",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Fort_Tower",
+"folder": "Env/Village",
+"x": -176.95411543806412,
+"y": -98.93150610152583,
+"sx": 9,
+"sy": 9,
+"sz": 26,
+"yaw": 20,
+"pitch": 0.0,
+"group": "BO_Fort",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Footbridge_Deck",
+"folder": "Env/Village",
+"x": 160.0,
+"y": 472.5,
+"sx": 76.83078426785913,
+"sy": 3,
+"sz": 0.4,
+"yaw": -103.05524722379661,
+"pitch": -0.8088569650171568,
+"group": "BO_Footbridge_Deck",
+"zrel": 0.0,
+"absz": 17.6
+},
+{
+"label": "BO_Footbridge_Rail1",
+"folder": "Env/Village",
+"x": 158.34394040370344,
+"y": 472.88401381943106,
+"sx": 76.83078426785913,
+"sy": 0.15,
+"sz": 1.0,
+"yaw": -103.05524722379661,
+"pitch": -0.8088569650171568,
+"group": "BO_Footbridge_Rail1",
+"zrel": 0.0,
+"absz": 17.8
+},
+{
+"label": "BO_Footbridge_Rail2",
+"folder": "Env/Village",
+"x": 161.65605959629656,
+"y": 472.11598618056894,
+"sx": 76.83078426785913,
+"sy": 0.15,
+"sz": 1.0,
+"yaw": -103.05524722379661,
+"pitch": -0.8088569650171568,
+"group": "BO_Footbridge_Rail2",
+"zrel": 0.0,
+"absz": 17.8
+},
+{
+"label": "BO_Warehouse_WallPx",
+"folder": "Env/Warehouse",
+"x": -220.26257085754492,
+"y": 46.15722383719419,
+"sx": 0.5,
+"sy": 14,
+"sz": 8,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Warehouse_WallNx_1",
+"folder": "Env/Warehouse",
+"x": -239.12402426863605,
+"y": 60.87950542739748,
+"sx": 0.5,
+"sy": 5.0,
+"sz": 8,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Warehouse_WallNx_2",
+"folder": "Env/Warehouse",
+"x": -232.35083401627412,
+"y": 66.80604689821415,
+"sx": 0.5,
+"sy": 5.0,
+"sz": 8,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Warehouse_WallNx_Lintel",
+"folder": "Env/Warehouse",
+"x": -235.73742914245508,
+"y": 63.84277616280581,
+"sx": 0.5,
+"sy": 4.0,
+"sz": 4.0,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 4.0,
+"absz": null
+},
+{
+"label": "BO_Warehouse_WallPy",
+"folder": "Env/Warehouse",
+"x": -222.92010731072858,
+"y": 59.4449061031125,
+"sx": 24,
+"sy": 0.5,
+"sz": 8,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Warehouse_WallNy",
+"folder": "Env/Warehouse",
+"x": -233.07989268927142,
+"y": 50.5550938968875,
+"sx": 24,
+"sy": 0.5,
+"sz": 8,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Warehouse_Roof",
+"folder": "Env/Warehouse",
+"x": -228,
+"y": 55,
+"sx": 24.6,
+"sy": 14.6,
+"sz": 0.5,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": 8,
+"absz": null
+},
+{
+"label": "BO_Warehouse_Floor",
+"folder": "Env/Warehouse",
+"x": -228,
+"y": 55,
+"sx": 23.0,
+"sy": 13.0,
+"sz": 0.25,
+"yaw": -48.81407483429035,
+"pitch": 0.0,
+"group": "BO_Warehouse",
+"zrel": -0.05,
+"absz": null
+},
+{
+"label": "BO_BabaHut_WallPx_1",
+"folder": "Env/Hut",
+"x": -378.72913553625955,
+"y": -122.98487054772406,
+"sx": 0.5,
+"sy": 3.0,
+"sz": 4.2,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_BabaHut_WallPx_2",
+"folder": "Env/Hut",
+"x": -381.8526107740317,
+"y": -119.08052650050891,
+"sx": 0.5,
+"sy": 3.0,
+"sz": 4.2,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_BabaHut_WallPx_Lintel",
+"folder": "Env/Hut",
+"x": -380.2908731551456,
+"y": -121.03269852411648,
+"sx": 0.5,
+"sy": 2.0,
+"sz": 1.6,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 2.6,
+"absz": null
+},
+{
+"label": "BO_BabaHut_WallNx",
+"folder": "Env/Hut",
+"x": -387.7091268448544,
+"y": -126.96730147588352,
+"sx": 0.5,
+"sy": 8,
+"sz": 4.2,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_BabaHut_WallPy",
+"folder": "Env/Hut",
+"x": -386.3426064283291,
+"y": -121.07174196458864,
+"sx": 10,
+"sy": 0.5,
+"sz": 4.2,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_BabaHut_WallNy",
+"folder": "Env/Hut",
+"x": -381.6573935716709,
+"y": -126.92825803541136,
+"sx": 10,
+"sy": 0.5,
+"sz": 4.2,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_BabaHut_Roof",
+"folder": "Env/Hut",
+"x": -384,
+"y": -124,
+"sx": 10.6,
+"sy": 8.6,
+"sz": 0.5,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 4.2,
+"absz": null
+},
+{
+"label": "BO_BabaHut_Floor",
+"folder": "Env/Hut",
+"x": -384,
+"y": -124,
+"sx": 9.0,
+"sy": 7.0,
+"sz": 0.25,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": -0.05,
+"absz": null
+},
+{
+"label": "BO_BabaHut_Chimney",
+"folder": "Env/Hut",
+"x": -388.6852128566582,
+"y": -124.54660816661013,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 6.5,
+"yaw": 38.65980825409009,
+"pitch": 0.0,
+"group": "BO_BabaHut",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shelter1_Back",
+"folder": "Env/Trail",
+"x": -478.6,
+"y": 195.0,
+"sx": 1.5,
+"sy": 8,
+"sz": 4.5,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter1",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shelter1_Overhang",
+"folder": "Env/Trail",
+"x": -476.5,
+"y": 195.0,
+"sx": 5.5,
+"sy": 8,
+"sz": 1.0,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter1",
+"zrel": 3.2,
+"absz": null
+},
+{
+"label": "BO_Shelter1_FirePit",
+"folder": "Env/Trail",
+"x": -474.5,
+"y": 195,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 0.35,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter1",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shelter2_Back",
+"folder": "Env/Trail",
+"x": -520.6,
+"y": 107.0,
+"sx": 1.5,
+"sy": 8,
+"sz": 4.5,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter2",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shelter2_Overhang",
+"folder": "Env/Trail",
+"x": -518.5,
+"y": 107.0,
+"sx": 5.5,
+"sy": 8,
+"sz": 1.0,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter2",
+"zrel": 3.2,
+"absz": null
+},
+{
+"label": "BO_Shelter2_FirePit",
+"folder": "Env/Trail",
+"x": -516.5,
+"y": 107,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 0.35,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter2",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shelter3_Back",
+"folder": "Env/Trail",
+"x": -551.6,
+"y": -10.0,
+"sx": 1.5,
+"sy": 8,
+"sz": 4.5,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter3",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shelter3_Overhang",
+"folder": "Env/Trail",
+"x": -549.5,
+"y": -10.0,
+"sx": 5.5,
+"sy": 8,
+"sz": 1.0,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter3",
+"zrel": 3.2,
+"absz": null
+},
+{
+"label": "BO_Shelter3_FirePit",
+"folder": "Env/Trail",
+"x": -547.5,
+"y": -10,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 0.35,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_Shelter3",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "CrumblingLedge_Piece_1",
+"folder": "Env/CliffPath",
+"x": 392.67314223561624,
+"y": 120.09338793268107,
+"sx": 3.0,
+"sy": 2.4,
+"sz": 0.12,
+"yaw": -15.945395900922854,
+"pitch": 0.0,
+"group": "CrumblingLedge_Piece_1",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "CrumblingLedge_Piece_2",
+"folder": "Env/CliffPath",
+"x": 395.5577140785387,
+"y": 119.26922454898894,
+"sx": 3.0,
+"sy": 2.4,
+"sz": 0.12,
+"yaw": -15.945395900922854,
+"pitch": 0.0,
+"group": "CrumblingLedge_Piece_2",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "CrumblingLedge_Piece_3",
+"folder": "Env/CliffPath",
+"x": 398.4422859214612,
+"y": 118.4450611652968,
+"sx": 3.0,
+"sy": 2.4,
+"sz": 0.12,
+"yaw": -15.945395900922854,
+"pitch": 0.0,
+"group": "CrumblingLedge_Piece_3",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "CrumblingLedge_Piece_4",
+"folder": "Env/CliffPath",
+"x": 401.2936027269497,
+"y": 117.51951898713297,
+"sx": 3.0,
+"sy": 2.4,
+"sz": 0.12,
+"yaw": -20.37643521383639,
+"pitch": 0.0,
+"group": "CrumblingLedge_Piece_4",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shrine_Plinth",
+"folder": "Env/Shrine",
+"x": 560,
+"y": 50,
+"sx": 12,
+"sy": 12,
+"sz": 0.35,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_Shrine",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_Shrine_Altar",
+"folder": "Env/Shrine",
+"x": 560,
+"y": 50,
+"sx": 2.2,
+"sy": 1.4,
+"sz": 1.1,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_Shrine",
+"zrel": 0.35,
+"absz": null
+},
+{
+"label": "BO_Shrine_Column1",
+"folder": "Env/Shrine",
+"x": 558.1698729810778,
+"y": 43.16987298107781,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 3.5,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_Shrine",
+"zrel": 0.35,
+"absz": null
+},
+{
+"label": "BO_Shrine_Column2",
+"folder": "Env/Shrine",
+"x": 566.8301270189222,
+"y": 48.16987298107781,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 5.5,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_Shrine",
+"zrel": 0.35,
+"absz": null
+},
+{
+"label": "BO_Shrine_Column3",
+"folder": "Env/Shrine",
+"x": 561.8301270189222,
+"y": 56.83012701892219,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 3.5,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_Shrine",
+"zrel": 0.35,
+"absz": null
+},
+{
+"label": "BO_Shrine_Column4",
+"folder": "Env/Shrine",
+"x": 553.1698729810778,
+"y": 51.83012701892219,
+"sx": 1.2,
+"sy": 1.2,
+"sz": 5.5,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_Shrine",
+"zrel": 0.35,
+"absz": null
+},
+{
+"label": "Gate_DarkValley",
+"folder": "Env/Gate",
+"x": 754.5861309700971,
+"y": -433.62043656699035,
+"sx": 2.0,
+"sy": 12.0,
+"sz": 14.0,
+"yaw": -73.30075576600639,
+"pitch": 0.0,
+"group": "Gate_DarkValley",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_GateFrame1",
+"folder": "Env/Gate",
+"x": 746.4446075457173,
+"y": -436.0628935943043,
+"sx": 4,
+"sy": 5,
+"sz": 18,
+"yaw": -73.30075576600639,
+"pitch": 0.0,
+"group": "BO_GateFrame1",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_GateFrame2",
+"folder": "Env/Gate",
+"x": 762.7276543944769,
+"y": -431.1779795396764,
+"sx": 4,
+"sy": 5,
+"sz": 18,
+"yaw": -73.30075576600639,
+"pitch": 0.0,
+"group": "BO_GateFrame2",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_GateFrame_Top",
+"folder": "Env/Gate",
+"x": 754.5861309700971,
+"y": -433.62043656699035,
+"sx": 4,
+"sy": 22,
+"sz": 3,
+"yaw": -73.30075576600639,
+"pitch": 0.0,
+"group": "BO_GateFrame_Top",
+"zrel": 14,
+"absz": null
+},
+{
+"label": "SM_GatePedestal_1",
+"folder": "Env/Gate",
+"x": 726,
+"y": -400,
+"sx": 1.4,
+"sy": 1.4,
+"sz": 1.2,
+"yaw": 0,
+"pitch": 0.0,
+"group": "SM_GatePedestal_1",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "SM_GatePedestal_2",
+"folder": "Env/Gate",
+"x": 738,
+"y": -400,
+"sx": 1.4,
+"sy": 1.4,
+"sz": 1.2,
+"yaw": 0,
+"pitch": 0.0,
+"group": "SM_GatePedestal_2",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "SM_GatePedestal_3",
+"folder": "Env/Gate",
+"x": 750,
+"y": -400,
+"sx": 1.4,
+"sy": 1.4,
+"sz": 1.2,
+"yaw": 0,
+"pitch": 0.0,
+"group": "SM_GatePedestal_3",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "SM_GatePedestal_4",
+"folder": "Env/Gate",
+"x": 762,
+"y": -400,
+"sx": 1.4,
+"sy": 1.4,
+"sz": 1.2,
+"yaw": 0,
+"pitch": 0.0,
+"group": "SM_GatePedestal_4",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_CrouchOverhang_Roof",
+"folder": "Env/Gate",
+"x": 803,
+"y": -436,
+"sx": 8,
+"sy": 6,
+"sz": 1.5,
+"yaw": -90.0,
+"pitch": 0.0,
+"group": "BO_CrouchOverhang",
+"zrel": 1.3,
+"absz": null
+},
+{
+"label": "BO_CrouchOverhang_Side1",
+"folder": "Env/Gate",
+"x": 800.4,
+"y": -436.0,
+"sx": 8,
+"sy": 0.8,
+"sz": 1.3,
+"yaw": -90.0,
+"pitch": 0.0,
+"group": "BO_CrouchOverhang",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_CrouchOverhang_Side2",
+"folder": "Env/Gate",
+"x": 805.6,
+"y": -436.0,
+"sx": 8,
+"sy": 0.8,
+"sz": 1.3,
+"yaw": -90.0,
+"pitch": 0.0,
+"group": "BO_CrouchOverhang",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_CrouchOverhang_Back",
+"folder": "Env/Gate",
+"x": 803.0,
+"y": -440.4,
+"sx": 0.8,
+"sy": 6,
+"sz": 3.5,
+"yaw": -90.0,
+"pitch": 0.0,
+"group": "BO_CrouchOverhang",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_CrouchOverhang_Cap",
+"folder": "Env/Gate",
+"x": 803,
+"y": -436,
+"sx": 8,
+"sy": 6,
+"sz": 2.0,
+"yaw": -90.0,
+"pitch": 0.0,
+"group": "BO_CrouchOverhang",
+"zrel": 2.8,
+"absz": null
+},
+{
+"label": "BO_JumpBlock_1",
+"folder": "Env/Gate",
+"x": 706.15,
+"y": -447.0,
+"sx": 1.7000000000000455,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP1",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 104.78571428571429
+},
+{
+"label": "BO_JumpBlock_2",
+"folder": "Env/Gate",
+"x": 707.85,
+"y": -447.0,
+"sx": 1.7000000000000455,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP2",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 105.57142857142857
+},
+{
+"label": "BO_JumpBlock_3",
+"folder": "Env/Gate",
+"x": 709.55,
+"y": -447.0,
+"sx": 1.7000000000000455,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP3",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 106.35714285714286
+},
+{
+"label": "BO_JumpBlock_4",
+"folder": "Env/Gate",
+"x": 711.25,
+"y": -447.0,
+"sx": 1.7000000000000455,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP4",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 107.14285714285714
+},
+{
+"label": "BO_JumpBlock_5",
+"folder": "Env/Gate",
+"x": 712.9499999999999,
+"y": -447.0,
+"sx": 1.7000000000000455,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP5",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 107.92857142857143
+},
+{
+"label": "BO_JumpBlock_6",
+"folder": "Env/Gate",
+"x": 714.65,
+"y": -447.0,
+"sx": 1.7000000000000455,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP6",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 108.71428571428571
+},
+{
+"label": "BO_JumpBlock_7",
+"folder": "Env/Gate",
+"x": 716.75,
+"y": -447.0,
+"sx": 2.5,
+"sy": 2.6,
+"sz": 0.0,
+"yaw": 0.0,
+"pitch": 0.0,
+"group": "JUMP7",
+"zrel": 0.0,
+"absz": null,
+"top_abs": 109.5
+},
+{
+"label": "BO_ArenaPillar_01",
+"folder": "Env/Arena",
+"x": 805.5,
+"y": -523.0,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 7.489600981974798,
+"yaw": 0,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_01",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_02",
+"folder": "Env/Arena",
+"x": 802.3515969889343,
+"y": -511.25,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 7.833480813557104,
+"yaw": 30,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_02",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_06",
+"folder": "Env/Arena",
+"x": 761.6484030110657,
+"y": -511.25,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 6.234385256354387,
+"yaw": 150,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_06",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_07",
+"folder": "Env/Arena",
+"x": 758.5,
+"y": -523.0,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 7.286466794257347,
+"yaw": 180,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_07",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_08",
+"folder": "Env/Arena",
+"x": 761.6484030110657,
+"y": -534.75,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 4.376733849839939,
+"yaw": 210,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_08",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_09",
+"folder": "Env/Arena",
+"x": 770.25,
+"y": -543.3515969889343,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 4.3576070197973955,
+"yaw": 240,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_09",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_10",
+"folder": "Env/Arena",
+"x": 782.0,
+"y": -546.5,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 5.235752276915959,
+"yaw": 270,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_10",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_11",
+"folder": "Env/Arena",
+"x": 793.75,
+"y": -543.3515969889343,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 8.082399839090716,
+"yaw": 300,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_11",
+"zrel": 0.0,
+"absz": null
+},
+{
+"label": "BO_ArenaPillar_12",
+"folder": "Env/Arena",
+"x": 802.3515969889343,
+"y": -534.75,
+"sx": 2.5,
+"sy": 2.5,
+"sz": 6.565553834016417,
+"yaw": 330,
+"pitch": 0.0,
+"group": "BO_ArenaPillar_12",
+"zrel": 0.0,
+"absz": null
+}
+],
+"groups": {
+"BO_House_01": {
+"x": -48.1112109850679,
+"y": 140.2287497825467,
+"rx": 3.5,
+"ry": 3.0,
+"yaw": -13.448615051686517
+},
+"BO_House_02": {
+"x": -42.768789014932096,
+"y": 164.65125021745328,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_03": {
+"x": -13.551210985067899,
+"y": 132.6687497825467,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_04": {
+"x": -8.208789014932092,
+"y": 157.09125021745328,
+"rx": 4.5,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_05": {
+"x": 22.928789014932107,
+"y": 124.68874978254674,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_06": {
+"x": 28.27121098506791,
+"y": 149.1112502174533,
+"rx": 3.5,
+"ry": 3.0,
+"yaw": -13.448615051686517
+},
+"BO_House_07": {
+"x": 59.40878901493208,
+"y": 116.70874978254675,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_08": {
+"x": 64.75121098506789,
+"y": 141.1312502174533,
+"rx": 4.5,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_09": {
+"x": 90.12878901493211,
+"y": 109.98874978254672,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_10": {
+"x": 95.47121098506791,
+"y": 134.41125021745327,
+"rx": 4.5,
+"ry": 3.5,
+"yaw": -13.448615051686517
+},
+"BO_House_11": {
+"x": -52.28718707889796,
+"y": 176.0,
+"rx": 3.5,
+"ry": 3.0,
+"yaw": 120
+},
+"BO_House_12": {
+"x": -80.0,
+"y": 192.0,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": 180
+},
+"BO_House_13": {
+"x": -112.0,
+"y": 160.0,
+"rx": 4.0,
+"ry": 3.5,
+"yaw": 270
+},
+"BO_House_SideStreet": {
+"x": -159.51551193845154,
+"y": 222.48276451283164,
+"rx": 5,
+"ry": 4,
+"yaw": 138.01278750418336
+},
+"BO_KarimHouse": {
+"x": -114,
+"y": 108,
+"rx": 7,
+"ry": 6,
+"yaw": 56.309932474020215
+},
+"BO_EastGate_Pillar1": {
+"x": 110.83713393389147,
+"y": 113.13710554172792,
+"rx": 1.5,
+"ry": 1.5,
+"yaw": -13.448615051686517
+},
+"BO_EastGate_Pillar2": {
+"x": 113.16286606610853,
+"y": 122.86289445827208,
+"rx": 1.5,
+"ry": 1.5,
+"yaw": -13.448615051686517
+},
+"BO_EastGate_Lintel": {
+"x": 112,
+"y": 118,
+"rx": 6.5,
+"ry": 1.5,
+"yaw": 76.55138494831348
+},
+"BO_Fort": {
+"x": -172,
+"y": -95,
+"rx": 14,
+"ry": 10,
+"yaw": 20
+},
+"BO_Warehouse": {
+"x": -228,
+"y": 55,
+"rx": 12.0,
+"ry": 7.0,
+"yaw": -48.81407483429035
+},
+"BO_BabaHut": {
+"x": -384,
+"y": -124,
+"rx": 5.0,
+"ry": 4.0,
+"yaw": 38.65980825409009
+},
+"BO_Shelter1": {
+"x": -475,
+"y": 195,
+"rx": 4,
+"ry": 4,
+"yaw": 0
+},
+"BO_Shelter2": {
+"x": -517,
+"y": 107,
+"rx": 4,
+"ry": 4,
+"yaw": 0
+},
+"BO_Shelter3": {
+"x": -548,
+"y": -10,
+"rx": 4,
+"ry": 4,
+"yaw": 0
+},
+"CrumblingLedge_Piece_1": {
+"x": 392.67314223561624,
+"y": 120.09338793268107,
+"rx": 1.5,
+"ry": 1.2,
+"yaw": -15.945395900922854
+},
+"CrumblingLedge_Piece_2": {
+"x": 395.5577140785387,
+"y": 119.26922454898894,
+"rx": 1.5,
+"ry": 1.2,
+"yaw": -15.945395900922854
+},
+"CrumblingLedge_Piece_3": {
+"x": 398.4422859214612,
+"y": 118.4450611652968,
+"rx": 1.5,
+"ry": 1.2,
+"yaw": -15.945395900922854
+},
+"CrumblingLedge_Piece_4": {
+"x": 401.2936027269497,
+"y": 117.51951898713297,
+"rx": 1.5,
+"ry": 1.2,
+"yaw": -20.37643521383639
+},
+"BO_Shrine": {
+"x": 560,
+"y": 50,
+"rx": 6,
+"ry": 6,
+"yaw": 30
+},
+"Gate_DarkValley": {
+"x": 754.5861309700971,
+"y": -433.62043656699035,
+"rx": 1.5,
+"ry": 8,
+"yaw": -73.30075576600639
+},
+"BO_GateFrame1": {
+"x": 746.4446075457173,
+"y": -436.0628935943043,
+"rx": 2,
+"ry": 2.5,
+"yaw": -73.30075576600639
+},
+"BO_GateFrame2": {
+"x": 762.7276543944769,
+"y": -431.1779795396764,
+"rx": 2,
+"ry": 2.5,
+"yaw": -73.30075576600639
+},
+"BO_GateFrame_Top": {
+"x": 754.5861309700971,
+"y": -433.62043656699035,
+"rx": 2,
+"ry": 11,
+"yaw": -73.30075576600639
+},
+"SM_GatePedestal_1": {
+"x": 726,
+"y": -400,
+"rx": 0.8,
+"ry": 0.8,
+"yaw": 0
+},
+"SM_GatePedestal_2": {
+"x": 738,
+"y": -400,
+"rx": 0.8,
+"ry": 0.8,
+"yaw": 0
+},
+"SM_GatePedestal_3": {
+"x": 750,
+"y": -400,
+"rx": 0.8,
+"ry": 0.8,
+"yaw": 0
+},
+"SM_GatePedestal_4": {
+"x": 762,
+"y": -400,
+"rx": 0.8,
+"ry": 0.8,
+"yaw": 0
+},
+"BO_CrouchOverhang": {
+"x": 803,
+"y": -436,
+"rx": 4,
+"ry": 3,
+"yaw": -90.0
+},
+"BO_ArenaPillar_01": {
+"x": 805.5,
+"y": -523.0,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 0
+},
+"BO_ArenaPillar_02": {
+"x": 802.3515969889343,
+"y": -511.25,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 30
+},
+"BO_ArenaPillar_06": {
+"x": 761.6484030110657,
+"y": -511.25,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 150
+},
+"BO_ArenaPillar_07": {
+"x": 758.5,
+"y": -523.0,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 180
+},
+"BO_ArenaPillar_08": {
+"x": 761.6484030110657,
+"y": -534.75,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 210
+},
+"BO_ArenaPillar_09": {
+"x": 770.25,
+"y": -543.3515969889343,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 240
+},
+"BO_ArenaPillar_10": {
+"x": 782.0,
+"y": -546.5,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 270
+},
+"BO_ArenaPillar_11": {
+"x": 793.75,
+"y": -543.3515969889343,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 300
+},
+"BO_ArenaPillar_12": {
+"x": 802.3515969889343,
+"y": -534.75,
+"rx": 1.25,
+"ry": 1.25,
+"yaw": 330
+}
+},
+"loc": {
+"LOC_StartCube": [
+250,
+600
+],
+"LOC_FirstApple": [
+172,
+522
+],
+"LOC_VillageEntrance": [
+0,
+330
+],
+"LOC_VillageCenter": [
+-80,
+160
+],
+"LOC_ZarinaSpot": [
+-48,
+192
+],
+"LOC_KarimHouse": [
+-109.00769823397293,
+115.4884526490406
+],
+"LOC_VillageEastGate": [
+106,
+120
+],
+"LOC_Warehouse": [
+-238.5360737258963,
+67.04122711531005
+],
+"LOC_WarehouseInterior": [
+-228,
+55
+],
+"LOC_ForestEdge": [
+-20,
+-150
+],
+"LOC_ForestLog_1": [
+22,
+-219
+],
+"LOC_ForestLog_2": [
+4,
+-409
+],
+"LOC_ForestLog_3": [
+-62,
+-264
+],
+"LOC_ForestStash": [
+-130,
+-420
+],
+"LOC_ForestScare": [
+94,
+-371
+],
+"LOC_TrailStart": [
+-200,
+190
+],
+"LOC_Shelter_1": [
+-475,
+195
+],
+"LOC_Shelter_2": [
+-517,
+107
+],
+"LOC_Shelter_3": [
+-548,
+-10
+],
+"LOC_Nightfall": [
+-566,
+-51
+],
+"LOC_BabaHut": [
+-377.7530495244558,
+-119.00243961956461
+],
+"LOC_HutInterior": [
+-384,
+-124
+],
+"LOC_HutCarvingWall": [
+-387.0453883568278,
+-126.43631068546226
+],
+"LOC_HutDescent": [
+-330,
+-80
+],
+"LOC_CliffPathStart": [
+140,
+122
+],
+"LOC_CrumblingSection": [
+397,
+119
+],
+"LOC_Rockfall": [
+273,
+141
+],
+"LOC_StaffAltar": [
+560,
+50
+],
+"LOC_GorgeEntrance": [
+592,
+-58
+],
+"LOC_AmbushEntry": [
+664.5,
+-257.5
+],
+"LOC_AmbushClearing": [
+672,
+-275
+],
+"LOC_AmbushExit": [
+680.5,
+-292
+],
+"LOC_ValleyGate": [
+752,
+-418
+],
+"LOC_Rune_Open": [
+790,
+-415
+],
+"LOC_Rune_Fight": [
+700,
+-440
+],
+"LOC_Rune_Crouch": [
+803,
+-438
+],
+"LOC_Rune_Ledge": [
+722,
+-447
+],
+"LOC_BossArena": [
+782,
+-523
+]
+},
+"locabs": {
+"LOC_Vista_Prologue": [
+-470,
+-60,
+290
+],
+"LOC_Vista_Dawn": [
+610,
+10,
+165
+]
+}
+}
