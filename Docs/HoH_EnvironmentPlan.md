@@ -590,3 +590,10 @@ Also tested: jump staircase → rune ledge reached; overhang blocks a standing p
 - Kill Z -60 m; `EdgeBlock_0-3` invisible walls at the map edge (Env/Blockers). `NAV_*` NavMeshBoundsVolumes (Env/Navigation); NavMesh paths verified between village, forest, gorge, ambush, gate and runes.
 - FPS: 60 (editor frame cap) in village, forest, trail, dark valley and arena (p95 18 ms), measured at the editor's Low scalability with grass on.
 - WBP_MainMenu Open Level -> `L_HunzaValley` (only the level name changed). All 42 LOC_ markers present. Handoff: Docs/HoH_EnvironmentMap.md. Scripts: Docs/HoH_Tools/phase8.
+
+## Escape-proofing pass (2026-12-07)
+- Problem: only the 4 map-edge walls existed. A terrain reachability test (player walkable angle 44.77°, 1.1 m jump-up) showed the player could leave along the river valley to both map edges, up the NW side valley, above the forest, around the switchback trail and along the gorge floor east of the shrine (map before: `HoH_Tools/escape/g0.png`, red = reachable and more than 40 m from any path or area).
+- Fix: 249 invisible walls `EscBlock_000-248` (Env/Blockers/Escape) along the line 42 m outside every path, platform and area (village fan, terraces, forest valley, dark basin). Hidden in game and not rendered (Show > Collision, Alt+C, to see them). Collision is BlockAll except Camera and Visibility, so the camera doesn't snap on them; they don't affect navigation. Each wall reaches 3 m below and 10 m above the ground along it.
+- Checks: 0 escape areas left in the terrain test (`escape/gA.png`). No pits where a player could get stuck. 1,494/1,494 capsule sweeps across the walls hit them. 2,408 capsule sweeps along every story path and all LOC_ markers and the PlayerStart hit no wall.
+- Limits: the test models terrain only (rocks, houses and foliage only block more). The checks were done with capsule sweeps in the editor, not by walking the character in game.
+- Re-run: `escape/walls.py 40 wA.json` -> `escape/reach2.py wA.json gA 43` -> `escape/place.py` (deletes and re-spawns EscBlock_*).

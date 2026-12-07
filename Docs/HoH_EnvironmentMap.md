@@ -57,7 +57,7 @@ All markers are empty TargetPoints in the Outliner folder **Locations**. Pick by
 - **Lighting:** `LM_LightingManager` (BP_LightingManager, folder Lighting). Set **Preset** (0 Morning Mist [default], 1 Dusk Fog, 2 Night Fog, 3 Post-Attack Fog) then call custom event **ApplyPreset**. Preset values are editable arrays on the actor (SunPitch, SunYaw, SunIntensity, SunColor, SkyIntensity, FogDensity, FogColor, VolFogExtinction). BeginPlay applies the current Preset.
 - **Dark valley mood:** `PPV_DarkValley` (local post process), `LFV_Dark_*`, `PL_DarkGlow_*`.
 - **Audio:** folder Audio: `AMB_ValleyWind` (global), `AMB_River_*`, `AMB_Village`, `AMB_Forest`, `AMB_HighWind_*`, `AMB_DarkDrone_*`. Sounds in /Game/HunzaValley/Audio are synthesized placeholders.
-- **Boundaries:** `EdgeBlock_0-3` (invisible walls at the map edge), Kill Z = -60 m.
+- **Boundaries:** `EdgeBlock_0-3` (invisible walls at the map edge), `EscBlock_000-248` (Env/Blockers/Escape, invisible walls ~42 m outside every path/area; Alt+C to see), Kill Z = -60 m.
 - **Navigation:** `NAV_Village`, `NAV_Forest`, `NAV_DarkValleyPath`, `NAV_AmbushClearing`, `NAV_GatePlaza`, `NAV_BossArena` (folder Env/Navigation).
 
 ## Walking times (real game, 4 m/s)
