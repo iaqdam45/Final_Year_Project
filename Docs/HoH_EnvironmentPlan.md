@@ -577,3 +577,16 @@ Also tested: jump staircase → rune ledge reached; overhang blocks a standing p
 - **Sightlines** (traces from 12 LOC_ points): the snow peak can be seen from the village, its entrance, the forest edge, the trail and the hut. The fort can be seen from the village centre, the forest edge and the trail start. The needle can be seen from the village centre and entrance. The gorge can be seen from the shrine. Three new poplars and one Phase 4 poplar that blocked these sightlines were removed.
 - **Walk tests:** all village routes and doors, all Phase 5 routes and the fort approach pass. The fix: `Drift_03/05/07/09` (Phase 4 snow drifts against doorways) are now walk-through, with no collision. **Known issue:** House_13's door leads into its collapsed slab (`House_13_036`, Phase 4 storm damage), so the interior isn't reachable from that door.
 - Scripts: `Docs/HoH_Tools/phase6/`.
+
+## Phase 7 result (2026-12-07): lighting, fog & atmosphere
+- `BP_LightingManager` (/Game/HunzaValley/Blueprints, actor `LM_LightingManager` in Lighting) is new (none existed). Presets: 0 Morning Mist (default), 1 Dusk Fog, 2 Night Fog, 3 Post-Attack Fog. Set Preset, then call ApplyPreset; BeginPlay applies it.
+- Height fog pools in the valley (actor at 50 m, falloff 0.25, thin high second layer), with volumetric fog and sun light shafts. Clouds were lowered to 2.6–5.6 km so the peaks go in and out of them.
+- Local fog: `LFV_River_*` (16), `LFV_Trail_*`, `LFV_Dark_*`, plus the existing forest LFVs. Dark valley: `PPV_DarkValley` (desaturated, cold purple tint, darker), `PL_DarkGlow_*` faint purple glow.
+- Snow: `FX_Snow_*` (EasySnow BP) at the trail, hut, cliff and shrine; `FX_Spindrift_*` on distant ridges.
+- Audio: synthesized loops `SW_HV_River/HighWind/DarkDrone/Forest/Village` + the existing `SW_MM_WindAmbience`; `AMB_*` actors in Audio.
+- Exposure clamped to EV 11.4–12.4 (slow adaptation), Lumen GI and reflections (final gather 1.5). Scripts: Docs/HoH_Tools/phase7.
+
+## Phase 8 result (2026-12-07): gameplay readiness & handoff
+- Kill Z -60 m; `EdgeBlock_0-3` invisible walls at the map edge (Env/Blockers). `NAV_*` NavMeshBoundsVolumes (Env/Navigation); NavMesh paths verified between village, forest, gorge, ambush, gate and runes.
+- FPS: 60 (editor frame cap) in village, forest, trail, dark valley and arena (p95 18 ms), measured at the editor's Low scalability with grass on.
+- WBP_MainMenu Open Level -> `L_HunzaValley` (only the level name changed). All 42 LOC_ markers present. Handoff: Docs/HoH_EnvironmentMap.md. Scripts: Docs/HoH_Tools/phase8.
